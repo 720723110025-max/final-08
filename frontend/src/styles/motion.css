@@ -1,0 +1,79 @@
+@keyframes card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page .card,
+.page .stat-card,
+.page .quick-card {
+  animation: card-enter .42s ease-out both;
+}
+
+.page .stat-card:nth-child(2) {
+  animation-delay: 60ms;
+}
+
+.page .stat-card:nth-child(3) {
+  animation-delay: 120ms;
+}
+
+.page .quick-card:nth-child(2) {
+  animation-delay: 70ms;
+}
+
+.sidebar nav a,
+.user-chip,
+button,
+.quick-card,
+.stat-card {
+  transition: color .18s ease, background-color .18s ease, border-color .18s ease,
+    box-shadow .18s ease, transform .18s ease;
+}
+
+.quick-card:hover,
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(27, 39, 62, .09);
+}
+
+.primary-btn:hover,
+.browse-btn:hover,
+.upload-another:hover,
+.download-btn:hover,
+.logout-button:hover {
+  background: #2453aa;
+  transform: translateY(-1px);
+  box-shadow: 0 5px 14px rgba(37, 99, 196, .2);
+}
+
+.sidebar nav a:hover {
+  transform: translateX(2px);
+}
+
+.auth-card input:focus {
+  border-color: #3b82f6;
+  outline: 3px solid rgba(59, 130, 246, .14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

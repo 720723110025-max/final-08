@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08152d"/>
+      <stop offset=".55" stop-color="#102c58"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 600 -600 0 1150 450)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2469c8" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#2469c8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="face" x1="870" y1="250" x2="1220" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#65b7ff" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#2856aa" stop-opacity=".08"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#8dbdff" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#glow)" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#grid)" d="M0 0h1600v1000H0z"/>
+  <g opacity=".8" stroke="#63aaff">
+    <path d="M0 190h430l84 84h190" stroke-opacity=".24"/>
+    <path d="M0 810h360l90-90h190" stroke-opacity=".2"/>
+    <path d="M1080 150h190l85-85h245" stroke-opacity=".22"/>
+    <path d="M1160 865h160l70 70h210" stroke-opacity=".24"/>
+    <circle cx="430" cy="190" r="4" fill="#83c2ff"/>
+    <circle cx="360" cy="810" r="4" fill="#83c2ff"/>
+    <circle cx="1270" cy="150" r="4" fill="#83c2ff"/>
+    <circle cx="1320" cy="865" r="4" fill="#83c2ff"/>
+  </g>
+  <g transform="translate(225 72)">
+    <path d="M563 100c-176 0-302 143-302 334v85c0 187 137 341 302 341s302-154 302-341v-85c0-191-126-334-302-334Z" fill="url(#face)" stroke="#77bdff" stroke-opacity=".42" stroke-width="3"/>
+    <path d="M410 420c37-46 79-46 116 0m75 0c37-46 79-46 116 0M440 503c72 48 164 48 236 0m-202 114c64 46 138 46 202 0" stroke="#95d1ff" stroke-opacity=".7" stroke-width="8" stroke-linecap="round"/>
+    <path d="M563 100v760M261 519h604M318 281l490 490M808 281 318 771" stroke="#67adff" stroke-opacity=".16" stroke-width="2"/>
+    <circle cx="563" cy="519" r="302" stroke="#63aaff" stroke-opacity=".18" stroke-width="2"/>
+    <circle cx="563" cy="519" r="367" stroke="#63aaff" stroke-opacity=".12" stroke-width="2" stroke-dasharray="8 14"/>
+    <path d="M260 519h70m466 0h70M563 217v70m0 464v70" stroke="#9cd5ff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M376 190h374M346 225h434M331 257h464" stroke="#75b9ff" stroke-opacity=".16" stroke-width="2"/>
+    <path d="M371 785h384M337 752h450M319 719h488" stroke="#75b9ff" stroke-opacity=".16" stroke-width="2"/>
+  </g>
+  <g fill="#9bcfff" font-family="Arial,sans-serif" opacity=".58">
+    <text x="100" y="130" font-size="16" letter-spacing="4">FACIAL AUTHENTICITY ANALYSIS</text>
+    <text x="1160" y="870" font-size="14" letter-spacing="3">CNN  /  RETINAFACE  /  GRAD-CAM</text>
+  </g>
+</svg>
